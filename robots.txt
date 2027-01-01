@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qkeeper78.github.io/qkeeper-site/sitemap.xml

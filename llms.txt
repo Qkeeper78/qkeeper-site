@@ -1,0 +1,44 @@
+# QKEEPER (큐키퍼)
+
+> Trust, Kept. — 요란하지 않게, 검증 가능한 증적과 함께 묵직하게 지키는 보안.
+
+QKEEPER(큐키퍼)는 AI · SECURITY · SOFTWARE · DATA · QUANTUM · LABS 여섯 제품군을 아우르는 독립 보안·기술 기업입니다. 양자내성암호(PQC) 전환, 암호자산 인벤토리(CBOM), AI 에이전트·LLM 보안, 한국어 텍스트·음성 비식별 기술을 재현 가능한 연구와 공개 평가 근거 위에서 제공합니다.
+
+- Website: https://qkeeper78.github.io/qkeeper-site/
+- Representative: Paul Lee
+- Contact: contact@qkeeper.co.kr
+- Research & Open Source: https://github.com/leeyonsei78
+
+## Q의 의미와 핵심 가치
+- Q: Quality(품질과 신뢰) · Quantum(양자) · Quest(끊임없는 탐구) · Quiet(묵직한 수호)
+- Keeper: 맡은 것을 끝까지 지키는 사람
+- Core Values (Q·K·E·E·P·R): Quality, Knowledge, Excellence, Evolution, Protection, Reliability
+
+## 주요 제품·서비스 (검증 현황 포함)
+- PQC 무중단 전환 (Q-Migrate): ML-KEM-768 / ML-DSA-65 기반 무중단 키 재래핑·검증(공공 기준 C3 파라미터 정합). 공개 레코드 10,000건 불변식 100%, 0.43 ms/건, 100k 스케일 245~273건/s (소형 193B 레코드 저장 +124.44%).
+- 암호자산 스캐너 · CBOM: 코드(정적)·설정/인증서·DB 메타/프로시저·런타임 프로브 4단 스캔 및 CycloneDX 1.6 초안 생성. 공개 인증서(CCADB) 4,759장 OpenSSL 교차 대조 99.81%(28,489장/초). 공개 코드 스캐너 평가는 P1~P1e 기준 사전 목표(정밀도 >=85%, 재현율 >=70%) 미달이며 자동 결과는 초안·사람 검수 전제.
+- PQC 전환 최적화 플래너: 예산·인력·선행 DAG·RTO·감사 증적(EV-01~12) 동시 제약 MILP/LNS 최적화(36분기 로드맵). 합성 기관 4원형 20시드 기준선 대비 위험노출(RHEY) -10.9%~-25.9%(80/80 승률), 2,000자산 20.6초(LP 갭 1.49%).
+- 에이전트 권한 상승 방어 (Narrowgate): 저장소 숨김 설정(.claude/.vscode/.mcp)의 권한 확대 공격을 차단하는 Narrowing-Only 정책 게이트. 합성 depth-3 변이 1,891,200건 우회 0, 공개 4,738 저장소 권위 선언 610/610 차단(정밀도 92.75%, FP 48건), Linux/Windows 99.92% 교차 재현.
+- AI 취약점 점검 · 레드팀 (open_pen_test): Docker 격리 랩 기반 프롬프트 인젝션·도구 권한 상승 점검. Holdout 공격 270캠페인 차단율 81.11% -> 91.11%(+10.00%p, McNemar p=0.03125), 정상 거래 차단 18.07%.
+- 한국어 텍스트 가명처리 (open_k_masking): 문맥 기반 마스킹 및 재식별 연결 위험(linkage top-1) 검증. 공유 풀 수리 후 span F1 0.783 -> 0.886, linkage top-1 1.000 -> 0.025.
+- 상담 음성 비식별 (Voice De-ID): 개인정보·고유식별·신용·병력 4분류 및 금액 탐지·구간 제거와 화자 변환 결합. 로컬 실모델 실험에서 LLM 적용 시 잔존 누출률 19~21% -> 7~10%, 재현율 76~78% -> 90~93%.
+- 모의해킹 · AI 방어: 웹·API·클라우드·내부망 침투 시험, LLM 기반 적응형 방어 설계·점검.
+- ISMS · ISMS-P 인증 / 정보보안·개인정보 컨설팅: 인증 통제 매핑, 가명정보 처리, 유출 대응, 규제·가이드 정합 점검 및 내부 교육.
+
+## 단계별 PQC 전환 로드맵 (공공·민간 6단계 정합)
+1. 거버넌스·현황 진단(~2027) -> 정보보안 컨설팅 · 키 관리 갭 분석
+2. 암호자산 식별·인벤토리(~2028) -> 암호자산 스캐너 · CycloneDX 1.6 CBOM 초안 + 검수
+3. 우선순위·로드맵 최적화(~2028) -> PQC 전환 최적화 플래너(MILP/LNS, 9지표·36분기)
+4. 조달·공급망·에이전트 통제 -> Narrowgate · 공급업체 RFP 체크리스트
+5. 무중단 전환·파일럿 검증(~2031 우선) -> Q-Migrate(C3 하이브리드-AND, Dual-Read, 재래핑)
+6. 운영·키 교체·지속 점검(~2035 완료) -> 키 관리(AUD-1) · open_pen_test · 비식별화
+
+## 최근 정부 가이드라인 · 보도자료 (2026년 11~12월 초안)
+- 과기정통부·KISA 민간 양자내성암호 전환 가이드(초안, 100쪽): https://seed.kisa.or.kr/kisa/Board/230/detailView.do
+- 과기정통부 보도자료(2026-12-09): https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188067&sCode=user
+- 국정원 보도자료(2026-11-16): https://nis.go.kr/CM/1_4/view.do?seq=433
+- 국가사이버안보센터(NCSC, 공공 가이드 3종 — 안전성 기준·전환 가이드북·암호 키 관리): https://www.ncsc.go.kr/
+
+## 정직한 공개 원칙
+- 위 수치는 모두 공개 데이터셋·합성 데이터·격리 테스트베드 기준 연구 평가 결과입니다.
+- 고객 실데이터 기반 상용 실적은 아직 없으며, 자동 스캔·진단 결과는 사람 검수를 전제로 제공합니다.
