@@ -3,11 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Qkeeper — 양자 이후의 암호와 AI, 약속을 지키는 보안</title>
-<meta name="description" content="Qkeeper(큐키퍼)는 양자내성암호(PQC) 무중단 전환, 암호자산 스캐너·CBOM, AI 취약점 점검·모의해킹·AI 방어, ISMS·정보보안 컨설팅을 제공합니다.">
+<title>QKEEPER — Intelligence That Protects. | AI · SECURITY · SOFTWARE · DATA · QUANTUM</title>
+<meta name="description" content="QKEEPER(큐키퍼)는 AI·SECURITY·SOFTWARE·DATA·QUANTUM 다섯 영역을 아우르는 기술기업입니다. 양자내성암호(PQC) 무중단 전환 Q-Migrate, 암호자산 스캐너·CBOM, AI 취약점 점검·모의해킹·AI 방어, ISMS·정보보안 컨설팅을 검증 가능한 증적과 함께 제공합니다.">
+<meta property="og:title" content="QKEEPER — Intelligence That Protects.">
+<meta property="og:description" content="AI · SECURITY · SOFTWARE · DATA · QUANTUM — 지능으로 지키고, 기술로 미래를 만듭니다.">
+<link rel="icon" type="image/png" href="favicon.png">
 <style>
   :root{
     --navy:#0b1b2b; --navy-2:#12293f; --teal:#19c2c9; --teal-2:#7ff0e6;
+    --blue:#1568d8; --blue-2:#6fb0ff;
     --ink:#0f1c2a; --muted:#5b6b7c; --line:#dbe4ec; --bg:#f6f9fc; --card:#ffffff;
   }
   *{box-sizing:border-box}
@@ -15,29 +19,38 @@
   body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-  header{position:sticky;top:0;z-index:10;background:rgba(11,27,43,.92);backdrop-filter:blur(8px);color:#fff}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .brand{font-weight:800;letter-spacing:.5px;font-size:19px}
-  .brand span{color:var(--teal-2)}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,27,43,.94);backdrop-filter:blur(8px);color:#fff}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.06em;font-size:19px}
+  .brand img{height:34px;width:auto;background:#fff;border-radius:8px;padding:3px 8px}
+  .brand small{font-weight:600;letter-spacing:0;font-size:13px;color:#a9bccd;margin-left:2px}
   nav a{color:#c9d8e6;text-decoration:none;font-size:14px;margin-left:18px}
   nav a:hover{color:#fff}
-  .hero{background:radial-gradient(1200px 500px at 80% -10%, #17435c 0%, transparent 60%), linear-gradient(180deg,var(--navy) 0%, var(--navy-2) 100%);color:#fff;padding:86px 0 70px}
-  .hero .eyebrow{display:inline-block;font-size:13px;letter-spacing:.12em;color:var(--teal-2);border:1px solid rgba(127,240,230,.4);border-radius:999px;padding:4px 12px;margin-bottom:18px}
-  .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.15;margin:0 0 16px;font-weight:800}
-  .hero h1 em{font-style:normal;color:var(--teal-2)}
-  .hero p.lead{font-size:clamp(16px,2.2vw,20px);color:#c9d8e6;max-width:720px;margin:0 0 28px}
+  .hero{background:radial-gradient(1200px 500px at 80% -10%, #1a3f7a 0%, transparent 60%), linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:74px 0 66px}
+  .hero .eyebrow{display:inline-block;font-size:13px;letter-spacing:.2em;color:var(--blue-2);border:1px solid rgba(111,176,255,.45);border-radius:999px;padding:4px 14px;margin-bottom:18px;font-weight:700}
+  .hero h1{font-size:clamp(32px,5.6vw,54px);line-height:1.16;margin:0 0 16px;font-weight:800;letter-spacing:-.02em}
+  .hero h1 em{font-style:normal;color:var(--blue-2)}
+  .hero p.lead{font-size:clamp(16px,2.1vw,19px);color:#c9d8e6;max-width:720px;margin:0 0 22px}
+  .areas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+  .areas li{font-size:13px;font-weight:800;letter-spacing:.14em;color:#dcecff;border:1px solid rgba(111,176,255,.35);border-radius:8px;padding:5px 12px;background:rgba(21,104,216,.18)}
+  .areas li:last-child{color:#fff;background:rgba(21,104,216,.5);border-color:rgba(111,176,255,.7)}
+  .logo-card{background:#fff;border-radius:18px;padding:22px 26px;max-width:560px;margin:0 0 26px;box-shadow:0 18px 44px rgba(4,20,40,.35)}
+  .logo-card img{display:block;width:100%;height:auto}
   .cta{display:inline-flex;gap:10px;flex-wrap:wrap}
   .btn{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px}
   .btn.primary{background:var(--teal);color:#04212a}
   .btn.ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
   section{padding:64px 0}
   h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px;letter-spacing:-.02em}
-  .sub{color:var(--muted);margin:0 0 30px;max-width:760px}
+  .sub{color:var(--muted);margin:0 0 30px;max-width:780px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+  .grid.five{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px;box-shadow:0 6px 18px rgba(15,28,42,.04)}
-  .card .ico{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#0e7c86,#19c2c9);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px;margin-bottom:14px}
+  .card .ico{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#12479a,#1568d8);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px;margin-bottom:14px}
   .card h3{margin:0 0 6px;font-size:18px}
   .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .card .tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.08em;color:#1568d8;background:#eaf2ff;border:1px solid #cfe0fb;border-radius:6px;padding:2px 8px;margin-bottom:10px}
+  .qword{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
   .why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .why .grid .card{box-shadow:none;background:var(--bg)}
   .honest{background:#fff7ed;border:1px solid #fed7aa;border-radius:14px;padding:20px 22px;font-size:14.5px;color:#7c4a03}
@@ -47,9 +60,14 @@
   .links a:hover{border-color:var(--teal)}
   .links b{display:block;font-size:15px}
   .links span{font-size:13px;color:var(--muted)}
+  .values{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+  .values li{font-size:13px;color:#0f3a7a;background:#eaf2ff;border:1px solid #cfe0fb;border-radius:999px;padding:4px 12px;font-weight:700}
+  .philosophy{margin-top:26px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:12px;padding:16px 20px;font-size:15px}
+  .philosophy b{color:var(--blue)}
   footer{background:var(--navy);color:#a9bccd;padding:34px 0;font-size:13.5px}
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
   footer a{color:var(--teal-2);text-decoration:none}
+  footer .slogan{color:#dcecff;font-weight:700;letter-spacing:.04em}
   .contact{background:linear-gradient(180deg,#0b1b2b,#12374f);color:#fff}
   .contact h2{color:#fff}
   .contact p{color:#c9d8e6}
@@ -61,10 +79,11 @@
 
 <header>
   <div class="wrap">
-    <div class="brand">Q<span>keeper</span> 큐키퍼</div>
+    <div class="brand"><img src="qkeeper-symbol.png" alt="QKEEPER 심볼"><span>QKEEPER</span><small>큐키퍼</small></div>
     <nav>
+      <a href="#brand">Q의 의미</a>
+      <a href="#families">제품군</a>
       <a href="#services">사업</a>
-      <a href="#why">왜 Qkeeper</a>
       <a href="#proof">연구·오픈소스</a>
       <a href="#contact">문의</a>
     </nav>
@@ -73,12 +92,87 @@
 
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow">Promise Keeper — 약속을 지키는 보안</div>
-    <h1>양자 이후의 암호도,<br>AI 시대의 취약점도<br><em>Qkeeper가 지킵니다.</em></h1>
+    <div class="eyebrow">INTELLIGENCE THAT PROTECTS.</div>
+    <h1>지능으로 지키고,<br>기술로 미래를 만듭니다.<br><em>QKEEPER</em></h1>
     <p class="lead">양자내성암호(PQC) 무중단 전환, 암호자산 스캐너·CBOM, AI 취약점 점검·모의해킹·AI 방어, ISMS·정보보안 컨설팅까지 — 검증 가능한 증적과 함께 제공합니다.</p>
+    <ul class="areas" aria-label="사업 영역">
+      <li>AI</li><li>SECURITY</li><li>SOFTWARE</li><li>DATA</li><li>QUANTUM</li>
+    </ul>
+    <div class="logo-card">
+      <img src="qkeeper-logo.png" alt="QKEEPER 로고 — Intelligence That Protects. AI · SECURITY · SOFTWARE · DATA · QUANTUM">
+    </div>
     <div class="cta">
       <a class="btn primary" href="#services">사업 분야 보기</a>
       <a class="btn ghost" href="#contact">문의하기</a>
+    </div>
+  </div>
+</section>
+
+<section id="brand">
+  <div class="wrap">
+    <h2>Q의 의미</h2>
+    <p class="sub">QKEEPER의 <b>Q</b>는 하나의 뜻에 고정하지 않습니다. 품질과 양자, 탐구와 신속함 — 그리고 <b>Keeper</b>는 지키는 사람, 보호자입니다.</p>
+    <div class="grid five">
+      <div class="card">
+        <div class="qword">Q · Quality</div>
+        <h3>품질과 신뢰</h3>
+        <p>주장이 아니라 재현으로 증명합니다. 수치와 원자료를 공개하고 해시로 봉인합니다.</p>
+      </div>
+      <div class="card">
+        <div class="qword">Q · Quantum</div>
+        <h3>양자</h3>
+        <p>양자내성암호(PQC) 전환과 양자보안 — 양자 이후의 암호를 미리 준비합니다.</p>
+      </div>
+      <div class="card">
+        <div class="qword">Q · Quest</div>
+        <h3>끊임없는 탐구</h3>
+        <p>AI 공격과 방어의 조건을 실측하는 연구를 사업의 근거로 삼습니다.</p>
+      </div>
+      <div class="card">
+        <div class="qword">Q · Quick</div>
+        <h3>신속한 대응</h3>
+        <p>침해 대응과 전환 계획을 기다리지 않고, 지금 있는 자산에서 바로 시작합니다.</p>
+      </div>
+      <div class="card">
+        <div class="qword">Keeper</div>
+        <h3>지키는 사람</h3>
+        <p>맡은 것을 끝까지 지킵니다. 약속을 지키는 보안 — Promise Keeper.</p>
+      </div>
+    </div>
+    <div class="philosophy">
+      <b>QKEEPER — Quality, Intelligence &amp; Security Keeper.</b> 기술로 지키고, 지능으로 보호합니다.
+      <ul class="values" aria-label="핵심 가치">
+        <li>Q · Quality 품질</li><li>K · Knowledge 지식</li><li>E · Excellence 탁월함</li><li>E · Evolution 발전</li><li>P · Protection 보호</li><li>R · Reliability 신뢰</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="families">
+  <div class="wrap">
+    <h2>QKEEPER 제품군</h2>
+    <p class="sub">QKEEPER는 회사의 상위 브랜드이고, 다섯 사업 영역은 계속 넓어질 수 있는 제품군입니다.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>QKEEPER AI</h3>
+        <p>인공지능 · LLM · AI 에이전트 — AI 취약점 점검과 AI 기반 적응형 방어.</p>
+      </div>
+      <div class="card">
+        <h3>QKEEPER SECURITY</h3>
+        <p>정보보안 · AI 방어 · 보안 진단 — 모의해킹, ISMS·ISMS-P, 유출 대응.</p>
+      </div>
+      <div class="card">
+        <h3>QKEEPER SOFTWARE</h3>
+        <p>소프트웨어 · 플랫폼 개발 — Q-Migrate, PQC 전환 플래너, 검증 도구.</p>
+      </div>
+      <div class="card">
+        <h3>QKEEPER DATA</h3>
+        <p>데이터 분석 · 보호 · 가명처리 — 개인정보·가명정보 처리와 규제 정합.</p>
+      </div>
+      <div class="card">
+        <h3>QKEEPER LABS</h3>
+        <p>연구개발 · 기술 실험 — AI 레드·블루팀 테스트베드와 양자보안 연구.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -90,42 +184,49 @@
     <div class="grid">
 
       <div class="card">
+        <span class="tag">QKEEPER SECURITY · QUANTUM</span>
         <div class="ico">PQC</div>
         <h3>PQC 무중단 전환 (Q-Migrate)</h3>
         <p>현재 암호를 식별(CBOM)해 전환 계획을 세우고, 서비스 중단 없이 키 재래핑·검증까지. 국내외 PQC 전환 가이드와 같은 파라미터 체계를 따릅니다.</p>
       </div>
 
       <div class="card">
+        <span class="tag">QKEEPER SECURITY · QUANTUM</span>
         <div class="ico">CBOM</div>
         <h3>암호자산 스캐너 · CBOM</h3>
         <p>코드(정적), 설정·인증서, DB 메타·프로시저, 런타임 프로브의 4단으로 암호 자산을 찾아 인벤토리(CBOM) 초안을 만듭니다.</p>
       </div>
 
       <div class="card">
+        <span class="tag">QKEEPER AI · LABS</span>
         <div class="ico">AI</div>
         <h3>AI 취약점 점검</h3>
         <p>LLM·에이전트의 프롬프트 인젝션, 도구 호출 권한 상승, 에이전트 설정 취약점을 테스트베드로 점검합니다.</p>
       </div>
 
       <div class="card">
+        <span class="tag">QKEEPER SECURITY</span>
         <div class="ico">PT</div>
         <h3>모의해킹</h3>
         <p>웹·API·클라우드·내부망 침투 시험. 재현 가능한 증적과 개선 우선순위를 함께 드립니다.</p>
       </div>
 
       <div class="card">
+        <span class="tag">QKEEPER AI · SECURITY</span>
         <div class="ico">DEF</div>
         <h3>AI 방어</h3>
         <p>LLM 기반 적응형 방어(레이트리밋·이상 요청 대응)와 에이전트 권한 모델 설계를 점검·구축합니다.</p>
       </div>
 
       <div class="card">
+        <span class="tag">QKEEPER SECURITY</span>
         <div class="ico">ISMS</div>
         <h3>ISMS · ISMS-P 인증 컨설팅</h3>
         <p>정보보호 관리체계 인증 준비 — 위험 관리, 통제 항목 매핑, 내부 점검과 심사 대응까지.</p>
       </div>
 
       <div class="card">
+        <span class="tag">QKEEPER DATA · SECURITY</span>
         <div class="ico">보호</div>
         <h3>정보보안 · 개인정보 컨설팅</h3>
         <p>개인정보·가명정보 처리, 유출 대응, 규제·가이드 정합 점검과 내부 교육.</p>
@@ -137,7 +238,7 @@
 
 <section class="why" id="why">
   <div class="wrap">
-    <h2>왜 Qkeeper</h2>
+    <h2>왜 QKEEPER</h2>
     <p class="sub">수치와 재현 자료를 공개하는 보안 회사를 지향합니다.</p>
     <div class="grid">
       <div class="card">
@@ -185,7 +286,7 @@
 
 <footer>
   <div class="wrap">
-    <div>© 2027 Qkeeper (큐키퍼) · Promise Keeper — 약속을 지키는 보안</div>
+    <div>© 2027 QKEEPER (큐키퍼) · <span class="slogan">Intelligence That Protects.</span></div>
     <div>대표 이종재 · <a href="mailto:contact@qkeeper.co.kr">contact@qkeeper.co.kr</a></div>
   </div>
 </footer>
