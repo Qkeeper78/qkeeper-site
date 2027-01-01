@@ -33,7 +33,11 @@ QKEEPER(큐키퍼)는 AI · SECURITY · SOFTWARE · DATA · QUANTUM · LABS 여�
 5. 무중단 전환·파일럿 검증(~2031 우선) -> Q-Migrate(C3 하이브리드-AND, Dual-Read, 재래핑)
 6. 운영·키 교체·지속 점검(~2035 완료) -> 키 관리(AUD-1) · open_pen_test · 비식별화
 
-## 최근 정부 가이드라인 · 보도자료 (2026년 11~12월 초안)
+## 최근 정부 가이드라인 · 보도자료 (2026년 12월)
+- 미국 5개 기관(ODNI·ONCD·NSA·CISA·NIST) 공동성명 — 우선 전환 대상 암호 공개(2026-12-30): https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography
+- NIST 암호 알고리즘 전환 타임라인(2026-12-30 개정, JSON·CSV 제공): https://csrc.nist.gov/projects/crypto-transitions/timelines
+- NIST 전환 일정 앞당김 발표(2026-12-30): https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines
+- 미국 NIST 일정: 지금 P-256·Ed25519 등 384비트 미만 타원곡선 Deprecated, 구형 DH·MQV Disallowed -> 2027-12-31 이후 해당 타원곡선 Disallowed(기존 서명 검증·키 재계산 예외) -> 2028-12-31 이후 RSA·P-384·P-521·Ed448 Deprecated -> 2032-12-31 이후 양자 취약 공개키 암호 전반 Disallowed
 - 과기정통부·KISA 민간 양자내성암호 전환 가이드(초안, 100쪽): https://seed.kisa.or.kr/kisa/Board/230/detailView.do
 - 과기정통부 보도자료(2026-12-09): https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188067&sCode=user
 - 국정원 보도자료(2026-11-16): https://nis.go.kr/CM/1_4/view.do?seq=433
