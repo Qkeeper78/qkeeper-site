@@ -645,6 +645,25 @@
       <a href="https://github.com/leeyonsei78/open_k_masking" target="_blank" rel="noopener"><b>open_k_masking</b><span>한국어 텍스트 가명처리 · linkage 검증</span></a>
       <a href="https://github.com/leeyonsei78/open_voice_deid" target="_blank" rel="noopener"><b>open_voice_deid</b><span>한국어 보험 상담 음성 비식별</span></a>
     </div>
+
+    <div class="scanner-box" style="margin-top:18px">
+      <h3>검증 방법론 — 주장이 아니라 재현으로</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th>원칙</th><th>무엇을 했나</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>사전 등록</b></td><td>결과를 보기 전에 합격 기준(정밀도 ≥ 85% · 재현율 ≥ 70%)과 평가 절차를 고정했습니다.</td></tr>
+            <tr><td><b>블라인드 판정</b></td><td>스캐너 출력을 열기 전에 검수 시트만으로 판정하고, 그 결과를 SHA-256 해시로 봉인한 뒤 채점했습니다.</td></tr>
+            <tr><td><b>동결 스캐너</b></td><td>평가 중 스캐너 코드를 고치지 않았고, 실행 파일 해시(<code>40f9df1a…98ed4</code>)를 함께 공개합니다.</td></tr>
+            <tr><td><b>교차 머신 재현</b></td><td>다른 PC(Windows 11 · CPU 전용)에서 같은 코퍼스를 다시 돌려 동일한 결정론 요약 해시(<code>a6f177e7…5b57</code>)가 나오는지 확인했습니다.</td></tr>
+            <tr><td><b>한계 공개</b></td><td>단일 LLM 판정자, 상위 5개 저장소에 표본 82/100 집중, 고객 실데이터 미검증을 그대로 적습니다.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="roadmap-note" style="margin-top:10px">공개 평가 결과 원격 커밋 <code>bd07d5b</code> · 봉인 시각 2027-01-01 11:04 UTC · 재현 패키지·프로토콜·해시 목록 요청은 <a href="mailto:contact@qkeeper.co.kr">contact@qkeeper.co.kr</a>.</p>
+    </div>
   </div>
 </section>
 
