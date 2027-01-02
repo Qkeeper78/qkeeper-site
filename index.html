@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QKEEPER — Trust, Kept. | PQC 전환 · CBOM 스캐너 · AI 보안</title>
-<meta name="description" content="QKEEPER(큐키퍼)는 AI·SECURITY·SOFTWARE·DATA·QUANTUM·LABS 여섯 제품군을 아우르는 독립 보안·기술 기업입니다. 양자내성암호(PQC) 무중단 전환 Q-Migrate, 4단 암호자산 스캐너·CBOM, PQC 전환 최적화 플래너, AI 에이전트 권한 방어(Narrowgate), AI 취약점 점검·한국어 가명처리·음성 비식별 기술을 검증 가능한 증적과 함께 제공합니다.">
+<meta name="description" content="QKEEPER(큐키퍼)는 AI·SECURITY·SOFTWARE·DATA·QUANTUM·LABS 여섯 제품군을 아우르는 독립 보안·기술 기업입니다. 양자내성암호(PQC) 무중단 전환 Q-Migrate, 4단 암호자산 스캐너·CBOM, PQC 전환 최적화 플래너, AI 에이전트 권한 방어(Narrowgate), AI 취약점 점검, 콜센터 AI 음성·STT 비식별 게이트웨이 Voice &amp; STT Guard를 검증 가능한 증적과 함께 제공합니다.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://qkeeper78.github.io/qkeeper-site/">
 <meta property="og:type" content="website">
@@ -38,7 +38,7 @@
       "sameAs": [
         "https://github.com/leeyonsei78"
       ],
-      "description": "양자내성암호(PQC) 무중단 전환, 4단 암호자산 스캐너·CBOM, AI 에이전트·LLM 보안, 한국어 텍스트·음성 비식별화를 검증 가능한 연구와 공개 평가 근거 위에서 제공하는 독립 보안·기술 기업."
+      "description": "양자내성암호(PQC) 무중단 전환, 4단 암호자산 스캐너·CBOM, AI 에이전트·LLM 보안, 콜센터 AI 음성·STT 비식별 게이트웨이(Voice & STT Guard)를 검증 가능한 연구와 공개 평가 근거 위에서 제공하는 독립 보안·기술 기업."
     },
     {
       "@type": "ItemList",
@@ -49,10 +49,11 @@
         {"@type": "ListItem", "position": 3, "name": "PQC 전환 최적화 플래너"},
         {"@type": "ListItem", "position": 4, "name": "AI 에이전트 권한 상승 방어 (Narrowgate)"},
         {"@type": "ListItem", "position": 5, "name": "AI 취약점 점검 · 레드팀 (open_pen_test)"},
-        {"@type": "ListItem", "position": 6, "name": "한국어 텍스트 가명처리 (open_k_masking)"},
-        {"@type": "ListItem", "position": 7, "name": "보험·상담 음성 비식별 (Voice De-ID)"},
-        {"@type": "ListItem", "position": 8, "name": "모의해킹 · AI 방어"},
-        {"@type": "ListItem", "position": 9, "name": "ISMS · ISMS-P 인증 / 정보보안·개인정보 컨설팅"}
+        {"@type": "ListItem", "position": 6, "name": "한국어 텍스트 가명처리 (open_k_masking) — Voice & STT Guard"},
+        {"@type": "ListItem", "position": 7, "name": "보험·상담 음성 비식별 (open_voice_deid) — Voice & STT Guard"},
+        {"@type": "ListItem", "position": 8, "name": "QKEEPER Voice & STT Guard — 콜센터 AI 음성·STT 비식별 게이트웨이"},
+        {"@type": "ListItem", "position": 9, "name": "모의해킹 · AI 방어"},
+        {"@type": "ListItem", "position": 10, "name": "ISMS · ISMS-P 인증 / 정보보안·개인정보 컨설팅"}
       ]
     },
     {
@@ -80,6 +81,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "아닙니다. 모든 수치는 공개 데이터셋(CCADB, UCI, Galster 등), 합성 데이터, 격리 테스트베드에서 측정한 연구·공개 평가 결과입니다. 고객 실데이터 기반 상용 실적은 아직 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Voice & STT Guard는 무엇이고, 기존 가명처리·음성 비식별과 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기존 서비스 6(한국어 텍스트 가명처리)과 7(보험·상담 음성 비식별)을 규제 산업 콜센터 AI(AIC) 도입 전단의 하나의 트랙으로 묶은 것입니다. STT 전사문과 원본 음성을 한 파이프라인에서 처리해, 합성 gold 314개 항목 기준 잔존 누출률(L1)을 규칙 D1 19.75%에서 로컬 LLM(gemma4:26b) D1 7.96%·D1_LN 7.32%로 낮췄고(Zeroth-Korean 114화자 화자 EER α=0.70: ignorant 0.0000→0.0789, semi-informed 0.0203→0.0867), AI Hub 금융 상담 STT 16,315대화에서는 규칙 기준선 100.0% → 62.8%(all)·64.4%(direct)로 남는 한계를 확인했습니다. 법적 익명화를 보장하지 않으며 '재식별 위험 감소'로 표현하고, 신용정보법 제33조 제2항(질병·상해 정보) 해석은 해석기관 간 엇갈림이 있어 대외 적용 시 법무 검토가 필요합니다."
           }
         },
         {
@@ -183,6 +192,7 @@
     <nav>
       <a href="#brand">Q의 의미</a>
       <a href="#families">제품군·사업</a>
+      <a href="#voice-stt">Voice &amp; STT</a>
       <a href="#roadmap">전환 로드맵</a>
       <a href="#scanner">스캐너 실측</a>
       <a href="#policy">정부 가이드</a>
@@ -302,19 +312,19 @@
       </div>
 
       <div class="card">
-        <span class="tag">QKEEPER DATA · SECURITY</span>
+        <span class="tag">QKEEPER DATA · SECURITY · Voice &amp; STT Guard</span>
         <div class="ico">MASK</div>
         <h3>한국어 텍스트 가명처리</h3>
-        <p>직접식별자뿐 아니라 병원명·거주지 같은 준식별자 연결 공격(linkage top-1)까지 고려해 문맥 기반 마스킹과 재식별 위험을 함께 점검합니다.</p>
-        <div class="evidence"><b>가상 시나리오·공개 평가</b> 공유 풀 수리 후 span F1 0.783 → 0.886 · linkage top-1 1.000 → 0.025</div>
+        <p>직접식별자뿐 아니라 병원명·거주지 같은 준식별자 연결 공격(linkage top-1)까지 고려해 문맥 기반 마스킹과 재식별 위험을 함께 점검합니다. <a href="#voice-stt" style="color:#1568d8;font-weight:700;text-decoration:none">통합 트랙 Voice &amp; STT Guard ↓</a></p>
+        <div class="evidence"><b>AI Hub 금융 상담 STT(D61, 16,315대화)</b> 식별자형 잔존 100.0% → 62.8%(all) · 64.4%(direct)<br><b>합성 임상형 400문서</b> 직접식별자 잔존 규칙 25.0~33.5% → 문맥 LLM 7.4~9.2%</div>
       </div>
 
       <div class="card">
-        <span class="tag">QKEEPER DATA · AI</span>
+        <span class="tag">QKEEPER DATA · AI · Voice &amp; STT Guard</span>
         <div class="ico">VOICE</div>
         <h3>보험·상담 음성 비식별</h3>
-        <p>한국어 상담 음성에서 개인정보·고유식별·신용·병력 4분류와 금액(수사형 포함)을 탐지·제거하고 화자 변환을 결합해 잔존 누출률을 줄입니다.</p>
-        <div class="evidence"><b>로컬 실모델 실험</b> LLM 탐지 결합 시 잔존 누출률 19~21% → 7~10%, 재현율 76~78% → 90~93% (사내 폐쇄망 검증 후속)</div>
+        <p>한국어 상담 음성에서 개인정보·고유식별·개인신용·병력 4분류와 금액(수사형 포함)을 탐지·제거하고 화자 변환을 결합해 잔존 누출률을 줄입니다. <a href="#voice-stt" style="color:#1568d8;font-weight:700;text-decoration:none">통합 트랙 Voice &amp; STT Guard ↓</a></p>
+        <div class="evidence"><b>합성 gold 314개 항목 잔존 누출률(L1)</b> 규칙 D1 19.75% → 로컬 LLM D1 7.96% · D1_LN 7.32% (LLM D2 10.19%)<br><b>화자 EER(S1, α=0.70)</b> ignorant 0.0000 → 0.0789 · semi-informed 0.0203 → 0.0867</div>
       </div>
 
       <div class="card">
@@ -331,6 +341,123 @@
         <p>정보보호 관리체계 인증 준비(위험 관리·통제 매핑·심사 대응), 개인정보·가명정보 처리, 유출 대응, 규제·가이드 정합 점검과 내부 교육을 지원합니다.</p>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<section id="voice-stt">
+  <div class="wrap">
+    <h2>QKEEPER Voice &amp; STT Guard</h2>
+    <p class="sub"><b>콜센터 AI 음성·STT 비식별 게이트웨이</b> — 보험·금융·공공 민원 상담 녹취에서 STT 전사문과 원본 음성을 한 파이프라인으로 가명처리하고, 재식별 위험 감소 지표(잔존 누출률 L1 · 화자 EER S1)와 업무 활용성을 내부망에서 실측합니다. 기존 서비스 6(<b>한국어 텍스트 가명처리</b>)과 7(<b>보험·상담 음성 비식별</b>)을 규제 산업 콜센터 AI(AIC) 도입 전단의 하나의 트랙으로 묶었습니다.</p>
+
+    <div class="grid four">
+      <div class="card">
+        <div class="qword">Layer 1 · D1 vs D2</div>
+        <h3>원본 음성까지 한 번에 — 이중 층 누출 차단</h3>
+        <p>STT 전사문만 가리면 원본 녹취에 화자 목소리와 한국어 수사 표현(&lsquo;공일공에 일이삼사…&rsquo;, &lsquo;삼백오십만 원&rsquo;)이 남습니다. 원본에서 구간 제거 후 목소리 변환(D1)과 변환 후 재전사·재탐지·제거(D2)를 짝지어 비교하고 부분 누출까지 계측합니다.</p>
+        <div class="evidence"><b>합성 gold 314개 항목 잔존 누출률(L1)</b><br>규칙 D1 <b>19.75%</b> (62/314) → 로컬 LLM<br>D1 <b>7.96%</b> (25/314) · D1_LN <b>7.32%</b> (23/314)<br>LLM D2 10.19% (32/314)</div>
+      </div>
+      <div class="card">
+        <div class="qword">Layer 2 · S1 EER</div>
+        <h3>화자 재식별 위험 감소 — S1 EER</h3>
+        <p>Zeroth-Korean 한국어 화자 114명(학습 57 · 시험 57, 중복 0)에서 목소리 변환(McAdams, α=0.70)의 화자 등오류율(EER)을 ignorant·semi-informed 공격 조건으로 측정했습니다.</p>
+        <div class="evidence"><b>S1 화자 EER (α=0.70)</b><br>ignorant <b>0.0000 → 0.0789</b> · semi-informed 0.0203 → <b>0.0867</b><br><b>U1 CER</b> 0.0630 → 0.1142</div>
+      </div>
+      <div class="card">
+        <div class="qword">STT · AI Hub D61</div>
+        <h3>실제 금융 상담 STT — 16,315대화</h3>
+        <p>AI Hub 금융 상담 STT(D61, 16,315대화 · 554,248발화, pronunciation 보기, 원본 문장 없이 집계값만)에서 숫자 구간 마스킹을 평가했습니다. 규칙 단독으로는 절반 이상이 남는 한계를 수치로 확인했습니다.</p>
+        <div class="evidence"><b>식별자형 잔존(pronunciation)</b><br>regex_baseline <b>100.0%</b> → korean_num_norm_regex <b>62.8%</b> (all) · <b>64.4%</b> (direct)<br><b>괄호 숫자 잔존(raw, all)</b> 13.8%</div>
+      </div>
+      <div class="card">
+        <div class="qword">Text · Context LLM</div>
+        <h3>합성 임상형 400문서 — 문맥 LLM</h3>
+        <p>Stage 0~2 난이도의 합성 임상형 문서 400건(대상자 단위 부트스트랩 95% CI, 10,000회)에서 규칙 기반과 문맥 LLM(llama3.1:8b)을 같은 가명 vault로 비교했습니다.</p>
+        <div class="evidence"><b>직접식별자 잔존(Stage 0~2)</b><br>규칙 25.0~33.5% → llama3.1:8b context <b>7.4~9.2%</b><br><b>linkage top-1</b> 규칙 직접 97.8% → 문맥 규칙 2.5% · LLM context 21.3~22.8%</div>
+      </div>
+    </div>
+
+    <div class="scanner-box" style="margin-top:18px">
+      <h3>실측 결과 — GitHub 공개 저장소 기준 (2027-01-02 확인)</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>자산 · 저장소</th>
+              <th>대상 데이터</th>
+              <th>지표</th>
+              <th>규칙 · 기준선</th>
+              <th>로컬 LLM · 정규화 후</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>open_voice_deid</b><br><code>paper/csl-submission</code> @ <code>35502c1</code></td>
+              <td>합성 보험 상담 + Zeroth-Korean 화자 114명(57/57, 중복 0) · 본실험 432행×2 (<code>verify: ok</code>, 재계산 일치) + qwen4 보조 비교</td>
+              <td>잔존 누출률 L1<br>(gold 314개 항목)</td>
+              <td class="num">규칙 D1 19.75%<br>(62/314)</td>
+              <td class="num">LLM D1 <b>7.96%</b> (25/314)<br>LLM D1_LN <b>7.32%</b> (23/314)<br>LLM D2 10.19% (32/314)</td>
+            </tr>
+            <tr>
+              <td><b>open_voice_deid</b><br><code>paper/csl-submission</code> @ <code>35502c1</code></td>
+              <td>Zeroth-Korean 화자 114명 (학습 57 · 시험 57, 중복 0) · McAdams α=0.70</td>
+              <td>화자 EER S1</td>
+              <td class="num">ignorant 0.0000<br>semi-informed 0.0203</td>
+              <td class="num">ignorant <b>0.0789</b><br>semi-informed <b>0.0867</b><br>U1 CER 0.0630 → 0.1142</td>
+            </tr>
+            <tr>
+              <td><b>open_k_masking</b><br><code>main</code> @ <code>f0c8999</code></td>
+              <td>AI Hub 금융 상담 STT D61 · 16,315대화 / 554,248발화 · pronunciation 보기 · 집계값만</td>
+              <td>식별자형 잔존</td>
+              <td class="num">regex_baseline 100.0%</td>
+              <td class="num">korean_num_norm_regex <b>62.8%</b> (all) · <b>64.4%</b> (direct)</td>
+            </tr>
+            <tr>
+              <td><b>open_k_masking</b><br><code>main</code> @ <code>f0c8999</code></td>
+              <td>AI Hub D61 괄호 숫자 구간(pronunciation, all)</td>
+              <td>괄호 숫자 잔존</td>
+              <td class="num">regex_baseline 100.0%</td>
+              <td class="num">korean_num_norm_regex_raw 13.8%</td>
+            </tr>
+            <tr>
+              <td><b>open_k_masking</b><br><code>main</code> @ <code>f0c8999</code></td>
+              <td>합성 임상형 400문서 (Stage 0~2, 10,000회 대상자 부트스트랩 95% CI)</td>
+              <td>직접식별자 잔존</td>
+              <td class="num">규칙 25.0~33.5%</td>
+              <td class="num">llama3.1:8b context <b>7.4~9.2%</b></td>
+            </tr>
+            <tr>
+              <td><b>open_k_masking</b><br><code>main</code> @ <code>f0c8999</code></td>
+              <td>합성 임상형 400문서 (Stage 0~2)</td>
+              <td>linkage top-1</td>
+              <td class="num">규칙 직접 97.8%</td>
+              <td class="num">문맥 규칙 2.5% · LLM context 21.3~22.8%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="roadmap-note" style="margin-top:10px">공개 저장소 <a href="https://github.com/leeyonsei78/open_voice_deid" target="_blank" rel="noopener">open_voice_deid</a> · <a href="https://github.com/leeyonsei78/open_k_masking" target="_blank" rel="noopener">open_k_masking</a> 실측 기록 기준. AI Hub D61은 원본 문장 없이 집계값만 공개하며, 모든 수치는 공개·합성 데이터 기준입니다.</p>
+    </div>
+
+    <div class="scanner-box" style="margin-top:18px">
+      <h3>탐지 4분류 — 법령 용어 기준</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th>분류</th><th>하위 유형 (예)</th><th>법적 근거</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>개인정보</b> <code>PERSONAL_INFO</code></td><td>이름 · 전화번호 · 주소 · 직장 · 가족관계 · 희귀한 사건</td><td>개인정보 보호법 제2조</td></tr>
+            <tr><td><b>고유식별정보</b> <code>UNIQUE_ID</code></td><td>주민등록번호 (현재 탐지 범위)</td><td>개인정보 보호법 시행령 제19조</td></tr>
+            <tr><td><b>개인신용정보</b> <code>CREDIT_INFO</code></td><td>카드 · 계좌번호, 보험료 · 보험금 · 환급금, 소득 · 대출 · 연체 금액</td><td>신용정보법 제2조 제1호의3다목</td></tr>
+            <tr><td><b>병력정보</b> <code>MEDICAL</code></td><td>병명 · 수술 · 투약 · 검사</td><td>개인정보 보호법 제23조 · 신용정보법 제33조 제2항</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="honest" style="margin-top:18px">
+      <b>정직하게 밝힙니다.</b> 이 처리는 법적 익명화를 보장하지 않으며 <b>&lsquo;재식별 위험 감소&rsquo;</b>로 표현합니다. <b>신용정보법 제33조 제2항(질병·상해 정보)</b>의 해석은 금융위원회(2023-04-06)와 법제처(20-0569)가 엇갈려, 대외 적용 문서에서는 <b>법무 검토 필수 항목</b>으로 명시합니다. 실측은 공개 데이터(Zeroth-Korean, AI Hub D61 집계)와 합성 데이터 기준이며 고객 실데이터는 사용하지 않았습니다. 원본 녹취·전사문·임베딩은 외부 클라우드로 반출하지 않고 <b>내부망 · 온프레미스</b>에서 처리하며, 외부 검증에는 집계 지표와 해시만 사용합니다.
     </div>
   </div>
 </section>
@@ -682,6 +809,10 @@
       <details>
         <summary>홈페이지에 공개된 수치는 고객사 실데이터 실적인가요?</summary>
         <p>아닙니다. 모든 수치는 공개 데이터셋(CCADB, UCI, Galster 등), 합성 데이터, 격리 테스트베드에서 측정한 연구·공개 평가 결과입니다. 고객 실데이터 기반 상용 실적은 아직 없습니다.</p>
+      </details>
+      <details>
+        <summary>Voice &amp; STT Guard는 무엇이고, 기존 가명처리·음성 비식별과 어떻게 다른가요?</summary>
+        <p>기존 서비스 6(한국어 텍스트 가명처리)과 7(보험·상담 음성 비식별)을 규제 산업 콜센터 AI(AIC) 도입 전단의 하나의 트랙으로 묶은 것입니다. STT 전사문과 원본 음성을 한 파이프라인에서 처리해, 합성 gold 314개 항목 기준 잔존 누출률(L1)을 규칙 D1 19.75%에서 로컬 LLM(gemma4:26b) D1 7.96%·D1_LN 7.32%로 낮췄고(Zeroth-Korean 114화자 화자 EER α=0.70: ignorant 0.0000→0.0789, semi-informed 0.0203→0.0867), AI Hub 금융 상담 STT 16,315대화에서는 규칙 기준선 100.0% → 62.8%(all)·64.4%(direct)로 남는 한계를 확인했습니다. 법적 익명화를 보장하지 않으며 &lsquo;재식별 위험 감소&rsquo;로 표현하고, 신용정보법 제33조 제2항(질병·상해 정보) 해석은 해석기관 간 엇갈림이 있어 대외 적용 시 법무 검토가 필요합니다.</p>
       </details>
       <details>
         <summary>연구 자료나 재현 패키지는 어떻게 요청하나요?</summary>
